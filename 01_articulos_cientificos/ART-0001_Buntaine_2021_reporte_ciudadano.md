@@ -23,15 +23,26 @@
 - DOI: Identificado en la publicación original.
 - Fecha de verificación: 7 de diciembre de 2026.
 
-## 3. Indexación
+## 3. Indexación y métricas
 
-- Web of Science: SSCI, confirmado en Master Journal List.
-- Scopus: Pendiente de consulta directa del registro de la revista.
-- Cobertura exacta del año 2021: Pendiente de comprobación.
-- Cuartil de 2021: No verificado.
+- Scopus: La editorial incluye la revista
+  entre sus servicios de indexación.
+- Web of Science: SSCI confirmado.
+- Cobertura histórica exacta en Scopus:
+  Pendiente de consulta directa.
+- SJR 2021: 3.811.
+- Cuartil SJR 2021: Q1.
+- Categoría: Public Administration.
+- CiteScore 2021: Pendiente de verificación.
+- Fecha de consulta: 7 de diciembre de 2026.
 
-## 4. Metodología y resultados
+## 4. Estado de verificación
 
+- Identidad bibliográfica: Verificada.
+- Indexación de la revista: Confirmada.
+- Cuartil SJR histórico: Verificado.
+- Evaluación del texto completo: Pendiente.
+- Dictamen general: Verificación parcial.
 - Diseño: Experimento de campo, acompañado de evidencia cualitativa.
 - Contexto: Kampala, Uganda.
 - Intervención: Reporte ciudadano mediante SMS sobre servicios de residuos sólidos.
